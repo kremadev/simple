@@ -7,6 +7,7 @@ enum {
 	TOKEN_SYSCALL,
 	TOKEN_DATA_OF,
 	TOKEN_ADDRESS_OF,
+	TOKEN_SET,
 };
 
 void token_init() {

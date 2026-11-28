@@ -1,0 +1,8 @@
+SECTION_DATA
+bytes 6 msg
+set msg "Hello"
+set_byte msg 6 0A
+
+SECTION_CODE
+syscall=1,1,&msg,6,
+syscall=60,0,,
